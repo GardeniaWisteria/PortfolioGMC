@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Asma | Portfolio</title>
+
+  <!--------------------- CSS -->
+  <link rel="stylesheet" href="PortfolioGMC.css" />
+
+</head>
+
+<body>
+  <!-- NAVBAR ----------------------------------------------------------------------->
+  <header>
+    <a href="#home" class="logo">Creativity loading.... <span>.</span></a>
+    <nav>
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HOME SECTION --------------------------------------------------------->
+  <section id="home" class="home">
+    <div class="home-content">
+      <h1>Hi, I'm <span>Asma</span></h1>
+      <h3>Medical Student & Digital Note-Taking Enthusiast</h3>
+      <p>
+        I’m passionate about rethinking how medical students learn — 
+        designing digital systems that make studying intuitive, structured, and fun.
+      </p>
+      <div class="home-buttons">
+        <a href="#work" class="btn">Explore My Work</a>
+        <a href="#about" class="btn-outline">About Me</a>
+      </div>
+    </div>
+
+    <div class="home-img">
+      <img 
+        src="https://i.pinimg.com/736x/bc/30/4a/bc304a95d2a3186a5d2da6c4b236177b.jpg" 
+        alt="Profile Photo"
+      >
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION ------------------------------------------------------------------->
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="about-container">
+      <article class="about-card">
+        <div class="about-text">
+          <blockquote>
+            “Learning medicine should feel like connecting ideas — not memorizing chaos.”
+          </blockquote>
+
+          <p>
+            Hello! I’m <strong>Asma</strong> — a medical student passionate about how 
+            <em>design and technology</em> can transform learning.  
+            Through my project <strong>Notiomed</strong>, I build structured, mindful 
+            note-taking systems that help students think clearer, remember better, 
+            and study with purpose.
+          </p>
+
+          <p>
+            My work lives at the intersection of <em>medicine</em>, <em>knowledge design</em>, 
+            and <em>digital productivity</em> — turning information into meaningful insight.
+          </p>
+        </div>
+
+        <!-- YouTube Thumbnail / Button ------------------------------------->
+        <figure class="about-media">
+          <a 
+            href="https://www.youtube.com/watch?v=Sy-fe_-ju2k" 
+            target="_blank" 
+            class="youtube-thumbnail"
+          >
+            <img 
+              src="https://img.youtube.com/vi/Sy-fe_-ju2k/hqdefault.jpg" 
+              alt="Study Flow Video Thumbnail"
+            >
+            <div class="play-button"> 
+              <i class="fas fa-play"></i>
+            </div>
+          </a>
+
+          <a 
+            href="https://www.youtube.com/watch?v=Sy-fe_-ju2k" 
+            target="_blank" 
+            class="btn youtube-btn"
+          >
+            ▶ Watch Study Flow Video
+          </a>
+        </figure>
+      </article>
+    </div>
+  </section>
+
+  <!-- Notion WORK SECTION ------------------------------------------------->
+  <section id="work">
+    <h2>My Workspace on Notion </h2>
+    <div class="work-grid">
+      <div class="work-card">
+        <img src="landingpage.png" alt="Notion workspace Preview">
+      </div>
+    </div>
+  </section>
+
+  <!-- ---RESUME SECTION ------------------------------------------------------------------->
+  <section id="resume">
+    <h2>Resume</h2>
+    <p>Download my resume to explore my academic and creative journey.</p>
+    <a href="resume.pdf" class="btn" download>Download Resume</a>
+  </section>
+
+  <!-- -----------CONTACT SECTION -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <form 
+      action="mailto: email@ex.com" 
+      method="post" 
+      enctype="text/plain" 
+      class="contact-form"
+    >
+      <label for="name">Your Name</label>
+      <input type="text" id="name" name="name" placeholder="Your Name" required>
+
+      <label for="email">Your Email</label>
+      <input type="email" id="email" name="email" placeholder="Your Email" required>
+
+      <label for="message">Your Message</label>
+      <textarea id="message" name="message" placeholder="Type your message..." rows="4" required></textarea>
+
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </section>
+
+  <!-----------------------------FOOTER ------------------>
+  <footer>
+    <p>© 2025 </p>
+  </footer>
+</body>
+</html>
